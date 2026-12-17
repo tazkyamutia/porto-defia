@@ -224,7 +224,7 @@ const projects = [
     category: 'copy',
     discipline: 'Copywriting & Social Ads',
     fit: 'full', // ads are shown whole, never cropped
-    year: '2024',
+    year: '2025',
     role: 'Copywriter · Layout',
     tools: ['Canva', 'Google Docs'],
     size: 'square',
@@ -259,7 +259,11 @@ const experience = [
     text: 'Shot with a DSLR using the basics of lighting, composition and shutter speed; did studio and commercial work (product, fashion, food and still life); and made photographs that support promotion, branding and communication research.'
   },
   {
-    year: '2025', period: 'May 2025 · 1 month', title: 'Volunteer · National Education Day', org: 'Kitabisa · Education', type: 'Volunteer',
+    year: '2025', period: '2025', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
+    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
+  },
+  {
+    year: '2025', period: 'May 2025 · 1 day', title: 'Volunteer · National Education Day', org: 'Kitabisa · Education', type: 'Volunteer',
     text: 'Brought back Indonesia’s traditional games for National Education Day: stilt walking, tug of war and more, played together so the children keep these national games alive.',
     photos: [
       { src: '/images/experience/kitabisa-may-1.jpg', w: 853, h: 1280, alt: 'Playing a traditional game in a line with a girl at the Kitabisa education day' },
@@ -267,17 +271,13 @@ const experience = [
     ]
   },
   {
-    year: '2025', period: 'Mar 2025 · 1 month', title: 'Volunteer · Ramadan with the Children', org: 'Kitabisa · Children', type: 'Volunteer',
+    year: '2025', period: 'Mar 2025 · 1 day', title: 'Volunteer · Ramadan with the Children', org: 'Kitabisa · Children', type: 'Volunteer',
     text: 'Made new memories with the children through diorama making, iftar together and lots of games. A reminder of how helping each other brings people closer without us even noticing.',
     photos: [
       { src: '/images/experience/kitabisa-mar-1.jpg', w: 853, h: 1280, alt: 'Standing with two boys holding their Story of Prophet Sulaiman diorama' },
       { src: '/images/experience/kitabisa-mar-2.jpg', w: 853, h: 1280, alt: 'Guiding children while they build a cardboard diorama' },
       { src: '/images/experience/kitabisa-mar-3.jpg', w: 853, h: 1280, alt: 'Four Kitabisa volunteers in navy vests smiling together' }
     ]
-  },
-  {
-    year: '2024', period: 'Since Sep 2024', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
-    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
   }
 ];
 
