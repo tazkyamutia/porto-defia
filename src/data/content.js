@@ -251,6 +251,18 @@ const projects = [
 /** Timeline. `type` shows as a small label. */
 const experience = [
   {
+    year: '2025', period: 'Since Sep 2025', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
+    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
+  },
+  {
+    year: '2025', period: 'Since Sep 2025', title: 'Web Design', org: 'Course · Communication Studies, UAI', type: 'Coursework',
+    text: 'Planned the information architecture (sitemap) and a UX research plan, turned research data into wireframes, curated digital assets with attention to copyright, and produced and presented a final interactive website prototype.'
+  },
+  {
+    year: '2025', period: 'Since Sep 2025', title: 'Advertising Photography', org: 'Course · Advertising Photography Techniques, UAI', type: 'Coursework',
+    text: 'Shot with a DSLR using the basics of lighting, composition and shutter speed; did studio and commercial work (product, fashion, food and still life); and made photographs that support promotion, branding and communication research.'
+  },
+  {
     year: '2025', period: 'May 2025 · 1 month', title: 'Volunteer · National Education Day', org: 'Kitabisa · Education', type: 'Volunteer',
     text: 'Brought back Indonesia’s traditional games for National Education Day: stilt walking, tug of war and more, played together so the children keep these national games alive.',
     photos: [
@@ -266,18 +278,6 @@ const experience = [
       { src: '/images/experience/kitabisa-mar-2.jpg', w: 853, h: 1280, alt: 'Guiding children while they build a cardboard diorama' },
       { src: '/images/experience/kitabisa-mar-3.jpg', w: 853, h: 1280, alt: 'Four Kitabisa volunteers in navy vests smiling together' }
     ]
-  },
-  {
-    year: '2024', period: 'Since Sep 2024', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
-    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
-  },
-  {
-    year: '2024', period: 'Since Sep 2024', title: 'Web Design', org: 'Course · Communication Studies, UAI', type: 'Coursework',
-    text: 'Planned the information architecture (sitemap) and a UX research plan, turned research data into wireframes, curated digital assets with attention to copyright, and produced and presented a final interactive website prototype.'
-  },
-  {
-    year: '2024', period: 'Since Sep 2024', title: 'Advertising Photography', org: 'Course · Advertising Photography Techniques, UAI', type: 'Coursework',
-    text: 'Shot with a DSLR using the basics of lighting, composition and shutter speed; did studio and commercial work (product, fashion, food and still life); and made photographs that support promotion, branding and communication research.'
   }
 ];
 
