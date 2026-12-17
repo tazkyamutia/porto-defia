@@ -195,7 +195,7 @@ const projects = [
     category: 'design',
     discipline: 'Brochure',
     fit: 'full', // design pieces are shown whole, never cropped
-    year: '2024',
+    year: '2025',
     role: 'Graphic Designer · Copywriter',
     tools: ['Canva', 'Illustrator'],
     size: 'square',
