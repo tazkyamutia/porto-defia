@@ -251,10 +251,6 @@ const projects = [
 /** Timeline. `type` shows as a small label. */
 const experience = [
   {
-    year: '2025', period: 'Since Sep 2025', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
-    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
-  },
-  {
     year: '2025', period: 'Since Sep 2025', title: 'Web Design', org: 'Course · Communication Studies, UAI', type: 'Coursework',
     text: 'Planned the information architecture (sitemap) and a UX research plan, turned research data into wireframes, curated digital assets with attention to copyright, and produced and presented a final interactive website prototype.'
   },
@@ -278,6 +274,10 @@ const experience = [
       { src: '/images/experience/kitabisa-mar-2.jpg', w: 853, h: 1280, alt: 'Guiding children while they build a cardboard diorama' },
       { src: '/images/experience/kitabisa-mar-3.jpg', w: 853, h: 1280, alt: 'Four Kitabisa volunteers in navy vests smiling together' }
     ]
+  },
+  {
+    year: '2024', period: 'Since Sep 2024', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
+    text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
   }
 ];
 
