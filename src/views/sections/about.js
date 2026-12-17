@@ -8,7 +8,7 @@ module.exports = function about({ profile }) {
   return `
   <section class="about section tex-linen" id="about" aria-labelledby="about-title">
     <div class="wrap">
-      ${sectionHead({ num: '01', kicker: 'About · Profil', id: 'about-title', title: 'A communicator <em>who</em> designs, writes &amp; shoots' })}
+      ${sectionHead({ num: '01', kicker: 'About · Profile', id: 'about-title', title: 'A communicator <em>who</em> designs, writes &amp; shoots' })}
 
       <div class="about__grid">
         <div class="about__photos">
@@ -37,13 +37,13 @@ module.exports = function about({ profile }) {
 
           <div class="notebook about__notebook" data-reveal="fade">
             <div class="notebook__block">
-              <p class="sticker sticker--butter">Pendidikan</p>
+              <p class="sticker sticker--butter">Education</p>
               <p class="notebook__strong">${esc(edu.place)}</p>
               <p>${esc(edu.title)} · ${esc(edu.years)}</p>
               ${edu.note ? `<p>${esc(edu.note)}</p>` : ''}
             </div>
             <div class="notebook__block">
-              <p class="sticker sticker--pink">Tentang</p>
+              <p class="sticker sticker--pink">About me</p>
               ${rest.map((p) => `<p>${esc(p)}</p>`).join('')}
             </div>
             <dl class="facts">

@@ -18,7 +18,7 @@ const profile = {
   role: 'Communication Student & Creative Explorer',
   location: 'Jakarta, Indonesia',
   university: 'Universitas Al Azhar Indonesia',
-  major: 'S1 Ilmu Komunikasi', majorEn: 'Communication Studies',
+  major: 'Bachelor of Communication Studies', majorEn: 'Communication Studies',
   availability: 'Open for internships & freelance in 2026',
   email: 'deviaazzazafira@gmail.com',
   phone: '+62 858-1190-2304', // from CV, not shown on the site yet
@@ -38,7 +38,7 @@ const profile = {
     'Good communication is not louder. It is clearer, kinder, and a little bit unexpected.',
   interests: ['Social media culture', 'Editorial design', 'Portrait photography', 'Short-form video', 'Brand storytelling', 'Copywriting'],
   education: [
-    { years: 'Since Sep 2024', title: 'S1 Ilmu Komunikasi', place: 'Universitas Al Azhar Indonesia', note: 'GPA 3.79 / 4.00' }
+    { years: 'Since Sep 2024', title: 'Bachelor of Communication Studies', place: 'Universitas Al Azhar Indonesia', note: 'GPA 3.79 / 4.00' }
   ],
   languages: ['Indonesian (fluent)', 'English (basic)'],
   tools: ['Microsoft Office (Word, Excel, PowerPoint)', 'Google Workspace (Docs, Sheets, Slides, Drive)', 'CapCut', 'Canva'],
@@ -104,8 +104,8 @@ const projects = [
   },
   {
     slug: 'ilmu-komunikasi-uai-website',
-    title: 'Ilmu Komunikasi UAI Website',
-    short: 'Komunikasi UAI',
+    title: 'UAI Communication Studies Website',
+    short: 'UAI Comms Web',
     category: 'design',
     discipline: 'Web Design',
     fit: 'full', // design pieces are shown whole, never cropped
@@ -118,7 +118,7 @@ const projects = [
     background:
       'Prospective students and parents needed a quick, trustworthy first impression of the programme (its campus, activities and people) on a single, readable page.',
     concept:
-      'Let the campus speak first. A full-bleed architectural hero, a warm greeting (“Selamat datang di website Ilmu Komunikasi UAI”) and an “Aktivitas Kami” grid that shows real student life.',
+      'Let the campus speak first. A full-bleed architectural hero, a warm greeting (“Welcome to the UAI Communication Studies website”) and an “Our Activities” grid that shows real student life.',
     process: [
       { title: 'Audit', text: 'Mapped what visitors look for first: programme overview, activities, and how to get in touch.' },
       { title: 'Identity', text: 'Defined a calm blue-white palette and type scale that matches the university while feeling youthful.' },
@@ -190,10 +190,10 @@ const projects = [
   },
   {
     slug: 'cegah-cerebral-palsy',
-    title: 'Cegah Cerebral Palsy Sejak Kandungan',
+    title: 'Preventing Cerebral Palsy from Pregnancy',
     short: 'Cerebral Palsy',
     category: 'design',
-    discipline: 'Brosur',
+    discipline: 'Brochure',
     fit: 'full', // design pieces are shown whole, never cropped
     year: '2024',
     role: 'Graphic Designer · Copywriter',
@@ -219,7 +219,7 @@ const projects = [
   },
   {
     slug: 'copywriting-snack-ads',
-    title: 'Kriuknya Peyek, Renyahnya Chimi',
+    title: 'Crunchy Peyek, Crispy Chimi',
     short: 'Snack Copy',
     category: 'copy',
     discipline: 'Copywriting & Social Ads',
@@ -231,9 +231,9 @@ const projects = [
     description: 'Ad copy for two snack brands, one proudly traditional and one playful and mood-driven, written to sound like the people who buy them.',
     image: '/images/works/copy-1.webp',
     background:
-      'Two local snacks, two very different audiences. Each needed a voice that sounded native to its buyers rather than generic “enak dan renyah” copy.',
+      'Two local snacks, two very different audiences. Each needed a voice that sounded native to its buyers rather than generic “tasty and crunchy” copy.',
     concept:
-      '“Nikmati Renyahnya, Kenali Budayanya” and “peyek dulu, baru cerita!” for Cemal Cemils peyek, a snack with heritage; “Ngemil asik, mood naik” with #renyahnyabikinsusahberhenti for Lemonilo Chimi and a younger, snack-break crowd.',
+      '“Enjoy the crunch, get to know the culture” and “peyek first, stories after!” for Cemal Cemils peyek, a snack with heritage; “Snack happy, mood up” with a #toocrunchytostop hashtag for Lemonilo Chimi and a younger, snack-break crowd.',
     process: [
       { title: 'Audience', text: 'Defined a persona for each brand: family gatherings vs. study-break snacking.' },
       { title: 'Writing', text: 'Drafted headline sets, tested rhythm out loud, and kept every line short enough for a thumbnail.' },
@@ -252,7 +252,7 @@ const projects = [
 const experience = [
   {
     year: '2025', period: 'May 2025 · 1 month', title: 'Volunteer · National Education Day', org: 'Kitabisa · Education', type: 'Volunteer',
-    text: 'Brought back the traditional games of Indonesia for Hari Pendidikan Nasional: egrang, tarik tambang and more, played together so the children keep these national games alive.',
+    text: 'Brought back Indonesia’s traditional games for National Education Day: stilt walking, tug of war and more, played together so the children keep these national games alive.',
     photos: [
       { src: '/images/experience/kitabisa-may-1.jpg', w: 853, h: 1280, alt: 'Playing a traditional game in a line with a girl at the Kitabisa education day' },
       { src: '/images/experience/kitabisa-may-2.jpg', w: 1280, h: 853, alt: 'Group selfie of volunteers and children at the Kitabisa education day' }
@@ -262,21 +262,21 @@ const experience = [
     year: '2025', period: 'Mar 2025 · 1 month', title: 'Volunteer · Ramadan with the Children', org: 'Kitabisa · Children', type: 'Volunteer',
     text: 'Made new memories with the children through diorama making, iftar together and lots of games. A reminder of how helping each other brings people closer without us even noticing.',
     photos: [
-      { src: '/images/experience/kitabisa-mar-1.jpg', w: 853, h: 1280, alt: 'Standing with two boys holding their Kisah Nabi Sulaiman diorama' },
+      { src: '/images/experience/kitabisa-mar-1.jpg', w: 853, h: 1280, alt: 'Standing with two boys holding their Story of Prophet Sulaiman diorama' },
       { src: '/images/experience/kitabisa-mar-2.jpg', w: 853, h: 1280, alt: 'Guiding children while they build a cardboard diorama' },
       { src: '/images/experience/kitabisa-mar-3.jpg', w: 853, h: 1280, alt: 'Four Kitabisa volunteers in navy vests smiling together' }
     ]
   },
   {
-    year: '2024', period: 'Since Sep 2024', title: 'Copywriting', org: 'Course · Ilmu Komunikasi UAI', type: 'Coursework',
+    year: '2024', period: 'Since Sep 2024', title: 'Copywriting', org: 'Course · Communication Studies, UAI', type: 'Coursework',
     text: 'Wrote engaging, persuasive copy matched to each target audience; made promotional content for Instagram, TikTok and websites; and shaped marketing messages around campaign goals while keeping communication ethics in mind.'
   },
   {
-    year: '2024', period: 'Since Sep 2024', title: 'Web Design', org: 'Course · Ilmu Komunikasi UAI', type: 'Coursework',
+    year: '2024', period: 'Since Sep 2024', title: 'Web Design', org: 'Course · Communication Studies, UAI', type: 'Coursework',
     text: 'Planned the information architecture (sitemap) and a UX research plan, turned research data into wireframes, curated digital assets with attention to copyright, and produced and presented a final interactive website prototype.'
   },
   {
-    year: '2024', period: 'Since Sep 2024', title: 'Advertising Photography', org: 'Course · Teknik Fotografi Advertising, UAI', type: 'Coursework',
+    year: '2024', period: 'Since Sep 2024', title: 'Advertising Photography', org: 'Course · Advertising Photography Techniques, UAI', type: 'Coursework',
     text: 'Shot with a DSLR using the basics of lighting, composition and shutter speed; did studio and commercial work (product, fashion, food and still life); and made photographs that support promotion, branding and communication research.'
   }
 ];
@@ -320,7 +320,7 @@ const journal = [
     excerpt: 'Two snack brands, two voices. A small case for listening before writing.',
     body: [
       'Before writing a single line, I read comments under competitors’ posts. That is where customers describe a product in their own words.',
-      '“Kriuk” and “renyah” both mean crunchy, but they live in different kitchens. Picking the right one is half the brief.'
+      '“Kriuk” and “renyah” both translate as crunchy, but they live in different kitchens. Picking the right one is half the brief.'
     ]
   },
   {
