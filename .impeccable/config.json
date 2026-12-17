@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "public/css/main.css"
+        ],
+        "createdAt": "2026-12-15T07:12:38.476Z",
+        "reason": "Claude: background-clip:text here fills letters with hard-stop gingham/cross-stitch fabric patterns (no colour gradient), reproducing the patterned letters in the user's scrapbook reference image"
+      }
+    ]
+  }
+}
